@@ -1,4 +1,4 @@
-# CS728 PA2 — Information Bottleneck and Classification
+# Information Bottleneck and Classification
 
 This submission implements all three required CLINC150 experiments at bottleneck widths 8, 32, 64, and 128.
 
